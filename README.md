@@ -1,2 +1,2 @@
 # 3wiseAES
-lean proof 3-wise security in under 20 rounds
+lean proof, achieving 3-wise security under 20 rounds with independent key model. 
